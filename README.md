@@ -2,7 +2,7 @@
 
 Análisis comparativo de modelos de aprendizaje automático supervisado para anticipar qué estudiantes de educación superior tienen mayor probabilidad de abandonar sus estudios, a partir de información académica, demográfica y socioeconómica disponible durante el primer año de cursada.
 
-Trabajo Práctico 1 de la materia Aprendizaje Automático (Maestría en Data Mining, UBA), octubre de 2025.
+Trabajo de análisis para Aprendizaje Automático, Maestría en Ciencia de Datos e IA, UBA. Octubre de 2025.
 
 **Autores:** Daniela Carbonell, Silvana Contreras, Christian Lombardo.
 
