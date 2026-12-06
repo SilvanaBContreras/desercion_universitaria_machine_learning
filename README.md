@@ -17,8 +17,6 @@ Análisis comparativo de modelos de aprendizaje automático supervisado para ant
 - Luego del preprocesamiento (codificación ordinal, binaria y one-hot, y creación de atributos derivados como los ratios de materias aprobadas sobre inscritas por semestre), el conjunto final quedó en 51 predictores numéricos.
 - Partición estratificada 70/30 entre entrenamiento y prueba, y validación cruzada estratificada durante la optimización de hiperparámetros.
 
-![Distribución de la variable objetivo](figuras/fig1_distribucion_target.png)
-
 ## Enfoque
 
 Se plantearon dos esquemas de clasificación:
