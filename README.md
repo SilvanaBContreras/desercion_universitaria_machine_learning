@@ -43,7 +43,7 @@ Los hiperparámetros se optimizaron con GridSearchCV, RandomizedSearchCV y Optun
 - El análisis de importancia de atributos mostró un patrón consistente entre modelos: el rendimiento académico del primer año, en particular los ratios de materias aprobadas sobre inscritas, fue el predictor más fuerte. El pago de matrícula al día también mostró relevancia. Las variables sociodemográficas tuvieron una influencia marginal.
 - Estos resultados provienen de un único conjunto de datos y de un análisis inductivo. Sugieren que un sistema de alerta temprana basado en estos modelos podría ser útil, pero su aplicabilidad debería evaluarse con datos de cada institución.
 
-El informe completo está en [`informe_desercion_universitaria.pdf`](informe_desercion_universitaria.pdf). La versión entregada originalmente se conserva en [`AA TP1 G8.pdf`](AA%20TP1%20G8.pdf).
+El informe completo está en [`informe_desercion_universitaria.pdf`](informe_desercion_universitaria.pdf).
 
 ## Estructura del repositorio
 
