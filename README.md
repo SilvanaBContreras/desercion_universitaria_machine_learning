@@ -43,7 +43,7 @@ Los hiperparámetros se optimizaron con GridSearchCV, RandomizedSearchCV y Optun
 - El análisis de importancia de atributos mostró un patrón consistente entre modelos: el rendimiento académico del primer año, en particular los ratios de materias aprobadas sobre inscritas, fue el predictor más fuerte. El pago de matrícula al día también mostró relevancia. Las variables sociodemográficas tuvieron una influencia marginal.
 - Estos resultados provienen de un único conjunto de datos y de un análisis inductivo. Sugieren que un sistema de alerta temprana basado en estos modelos podría ser útil, pero su aplicabilidad debería evaluarse con datos de cada institución.
 
-El informe completo está en [`AA TP1 G8.pdf`](AA%20TP1%20G8.pdf).
+El informe completo está en [`informe_desercion_universitaria.pdf`](informe_desercion_universitaria.pdf). La versión entregada originalmente se conserva en [`AA TP1 G8.pdf`](AA%20TP1%20G8.pdf).
 
 ## Estructura del repositorio
 
@@ -60,6 +60,8 @@ El informe completo está en [`AA TP1 G8.pdf`](AA%20TP1%20G8.pdf).
 | `AA_TP1_G8_figuras_informe.ipynb` | Figuras del informe: distribución de la variable objetivo y curvas de complejidad de todos los modelos |
 | `figuras/` | Figuras del informe en `.png` |
 | `datos_curvas/` | Valores de cada curva de complejidad en `.csv` |
+| `informe_desercion_universitaria.pdf` | Informe completo |
+| `AA TP1 G8.pdf` | Informe en su versión entregada originalmente |
 | `datos_TP1_2025.csv` | Datos originales |
 | `X_*.parquet`, `y_*.parquet` | Conjuntos transformados y particiones de entrenamiento y prueba (binaria y ternaria) generados en el notebook de EDA |
 
