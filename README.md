@@ -4,6 +4,8 @@ Análisis comparativo de modelos de aprendizaje automático supervisado para ant
 
 **Autores:** Daniela Carbonell, Silvana Contreras, Christian Lombardo.
 
+**Informe completo:** [`AA_informe_desercion_universitaria.pdf`](AA_informe_desercion_universitaria.pdf)
+
 ## Pregunta de investigación
 
 ¿Qué variables permiten anticipar la probabilidad de deserción de un estudiante universitario?
