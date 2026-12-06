@@ -12,7 +12,7 @@ Trabajo de análisis para Aprendizaje Automático, Maestría en Ciencia de Datos
 
 ## Datos
 
-- 57.510 registros de estudiantes y 28 variables originales, relevadas al momento de la inscripción y durante el primer año de cursada. El conjunto fue provisto por la cátedra en el marco de la consigna del trabajo práctico.
+- 57.510 registros de estudiantes y 28 variables originales, relevadas al momento de la inscripción y durante el primer año de cursada.
 - Variable objetivo con tres categorías: Desertor (62,1%), En curso (24,5%) y Graduado (13,5%).
 - Luego del preprocesamiento (codificación ordinal, binaria y one-hot, y creación de atributos derivados como los ratios de materias aprobadas sobre inscritas por semestre), el conjunto final quedó en 51 predictores numéricos.
 - Partición estratificada 70/30 entre entrenamiento y prueba, y validación cruzada estratificada durante la optimización de hiperparámetros.
